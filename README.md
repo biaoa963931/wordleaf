@@ -20,7 +20,7 @@ v1.8.2 调整：Basalt 默认模型从 `qwen4-35b-a3b-basalt` 切换为本机当
 
 v1.9.0 新增：设置页「Basalt 模型配置」升级为 **「AI 模型设置」**，支持**本地 Basalt / DeepSeek API 双服务商切换**：两套地址、模型与 Key 各自保存，切换不丢失；DeepSeek 默认 `https://api.deepseek.com/v1` + `deepseek-chat`（可选 `deepseek-reasoner`），`deepseek-chat` 使用 JSON Object 模式，`deepseek-reasoner` 自动省略不支持的参数；API Key 只存本机且接口永不明文回显；切换服务商时清空模型分档，避免把错的模型名发给另一家。文章元信息会记录 `ai_provider` 与生成来源（Basalt 本地生成 / DeepSeek API 生成）。
 
-美术风格为暖羊皮纸书卷感的「泰拉文库风」，所有数据只保存在本机。
+美术风格为暖羊皮纸书卷感的「泰拉文库风」，美术设计借鉴自 B 站 UP 主 **bili_45520585709** 的「明日方舟阅读器」（详见文末「致谢」）；所有数据只保存在本机。
 
 ## 启动
 
@@ -258,3 +258,9 @@ python server.py
 - 墨墨 Token、本地 Basalt Key 与 DeepSeek API Key 仅保存在本机 `data/settings.json`，只用于向对应服务读取单词或生成文章。
 - 使用本地 Basalt 时，生成与翻译只发往你设置的本机 Basalt 地址，不经过任何第三方中转；切换到 DeepSeek API 时，生成与预翻译请求只发送到你设置的 DeepSeek 地址（默认 `https://api.deepseek.com`）。
 - 朗读使用浏览器内置语音；阅读、点词查询、小测、统计和记忆卡完全在本机完成。
+
+## 致谢
+
+本项目的「泰拉文库风」美术风格、阅读器排版与视觉设计借鉴了 B 站 UP 主 **bili_45520585709** 的「明日方舟阅读器」，感谢原作者的创意与分享。
+
+- 原作视频：<https://www.bilibili.com/video/BV1uPWn6eEPN>

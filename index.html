@@ -5081,6 +5081,11 @@ function settingsHTML() {
           </div>
           <div class="field-hint">数据文件位于项目目录 <code>data/</code>：settings.json（设置）、articles.json（书库与预翻译词库）、archive.json（归档区）、favorites.json（收藏夹）、progress.json（记忆卡与复习记录）。备份这几个文件即可迁移全部数据。</div>
         </section>
+        <section class="card" id="creditsCard">
+          <div class="card-head"><div><div class="kicker">CREDITS · 致谢</div><h2 class="card-title">美术与灵感致谢</h2></div></div>
+          <div class="field-hint" style="margin-top:0">本网页的美术风格与阅读器视觉设计借鉴了 B 站 UP 主 <b>bili_45520585709</b> 的「明日方舟阅读器」，在此向原作者的创意与分享致以诚挚感谢。</div>
+          <div style="margin-top:9px"><a class="link-btn" id="creditsLink" href="https://www.bilibili.com/video/BV1uPWn6eEPN" target="_blank" rel="noopener noreferrer">前往 B 站查看原作视频 ${ic('arrow')}</a></div>
+        </section>
       </div>
     </div>
     <p class="footnote">拾词 WORDLEAF v${esc(st.version || '1.0.0')} · 本地服务 http://127.0.0.1:8765 · AI 模型 ${esc(activeModel || '未设置')}</p>
