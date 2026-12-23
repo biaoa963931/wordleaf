@@ -1,0 +1,26 @@
+# 个人数据与密钥（墨墨 Token、AI API Key、文章、收藏、复习进度）
+data/
+*.local.json
+
+# 发布压缩包
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
+*~
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
